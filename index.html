@@ -34,7 +34,7 @@ body {
   box-shadow: 0 10px 35px rgba(140, 105, 35, .12);
 }
 
-/* صورة البروفايل الدائرية */
+/* صورة البروفايل */
 
 .logo {
   width: 145px;
@@ -89,46 +89,6 @@ h1 {
   object-fit: contain;
 }
 
-.qr-box {
-  margin-top: 28px;
-  padding: 20px 10px;
-  border: 1px solid #e8d5ad;
-  background: #fffdf8;
-  border-radius: 17px;
-}
-
-.qr-box h2 {
-  color: #a77b27;
-  font-size: 20px;
-  margin-bottom: 10px;
-}
-
-.qr-box p {
-  color: #82765f;
-  font-size: 13px;
-  margin-bottom: 18px;
-}
-
-#qrcode {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 180px;
-}
-
-#qrcode img,
-#qrcode canvas {
-  display: block;
-  margin: auto;
-  max-width: 100%;
-}
-
-#qr-error {
-  color: #b33;
-  font-size: 13px;
-  margin-top: 10px;
-}
-
 footer {
   margin-top: 25px;
   font-size: 12px;
@@ -141,21 +101,18 @@ footer {
 
 <main class="container">
 
-  <!-- صورة البروفايل -->
   <img
     class="logo"
     src="75840.jpg"
     alt="صورة أبو جاد ستور"
   >
 
-  <!-- الاسم -->
   <h1>أبو جاد ستور</h1>
 
   <p class="description">
     أهلاً وسهلاً بيكم في الصفحة الرسمية للمتجر
   </p>
 
-  <!-- Facebook -->
   <a class="social-link"
      href="https://www.facebook.com/share/1AHzXWcnTh/"
      target="_blank" rel="noopener noreferrer">
@@ -166,7 +123,6 @@ footer {
     صفحتنا على فيسبوك
   </a>
 
-  <!-- WhatsApp -->
   <a class="social-link"
      href="https://wa.me/201096363977"
      target="_blank" rel="noopener noreferrer">
@@ -177,7 +133,6 @@ footer {
     تواصل معنا واتساب
   </a>
 
-  <!-- TikTok -->
   <a class="social-link"
      href="https://www.tiktok.com/@mohamedadel7990"
      target="_blank" rel="noopener noreferrer">
@@ -188,49 +143,11 @@ footer {
     تابعنا على تيك توك
   </a>
 
-  <!-- QR Code -->
-  <section class="qr-box">
-
-    <h2>رمز QR الخاص بالمتجر</h2>
-
-    <p>امسح الرمز لفتح صفحة أبو جاد ستور</p>
-
-    <div id="qrcode"></div>
-
-    <p id="qr-error"></p>
-
-  </section>
-
   <footer>
     جميع الحقوق محفوظة © أبو جاد ستور
   </footer>
 
 </main>
-
-<!-- مكتبة إنشاء QR -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-
-<script>
-const qrContainer = document.getElementById("qrcode");
-const qrError = document.getElementById("qr-error");
-
-if (typeof QRCode !== "undefined") {
-
-  new QRCode(qrContainer, {
-    text: window.location.href,
-    width: 180,
-    height: 180,
-    colorDark: "#29251d",
-    colorLight: "#ffffff",
-    correctLevel: QRCode.CorrectLevel.H
-  });
-
-} else {
-
-  qrError.textContent = "تعذر تحميل رمز QR. تحقق من اتصال الإنترنت.";
-
-}
-</script>
 
 </body>
 </html>
