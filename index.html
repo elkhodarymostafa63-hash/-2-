@@ -3,9 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#ffffff">
 
-<title>أبو جاد ستور | الصفحة الرسمية</title>
+<title>  أبو جاد ستور  </title>
 
 <style>
 * {
@@ -16,10 +15,15 @@
 
 body {
   font-family: Tahoma, Arial, sans-serif;
-  background: #faf8f2;
+  background:
+    radial-gradient(circle at top, #fff8e7, transparent 45%),
+    linear-gradient(135deg, #ffffff, #f8f2e5, #ffffff);
   color: #29251d;
   min-height: 100vh;
-  padding: 30px 15px;
+  padding: 25px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .container {
@@ -27,39 +31,79 @@ body {
   max-width: 430px;
   margin: auto;
   text-align: center;
-  background: #fff;
-  border: 1px solid #e5d2a7;
+  padding: 32px 22px;
+  background: rgba(255,255,255,.97);
+  border: 1px solid #d8bd7b;
   border-radius: 25px;
-  padding: 30px 22px;
-  box-shadow: 0 10px 35px rgba(140, 105, 35, .12);
+  box-shadow: 0 12px 40px #a67e2a20;
+  position: relative;
+  overflow: hidden;
 }
 
-/* صورة البروفايل */
+.container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg,#b58a35,#f3dfaa,#b58a35);
+}
+
+/* الدائرة الذهبية والشعار */
 
 .logo {
-  width: 145px;
-  height: 145px;
-  margin: auto;
-  display: block;
+  width: 165px;
+  height: 165px;
+  margin: 5px auto 0;
   border-radius: 50%;
-  object-fit: cover;
-  object-position: center 25%;
-  border: 5px solid #fff7e7;
-  box-shadow: 0 5px 20px #b58a3640;
-  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at 35% 25%,#fffef8,#f1dfb6);
+  border: 4px solid #c49a43;
+  box-shadow:
+    0 0 0 5px #fff,
+    0 0 0 7px #dfc37e,
+    0 8px 25px #b58a3540;
 }
+
+.logo svg {
+  width: 125px;
+  height: 125px;
+}
+
+/* اسم المتجر */
 
 h1 {
-  color: #a77b27;
-  margin-top: 18px;
+  margin-top: 24px;
   font-size: 29px;
+  color: #a77b27;
+  font-weight: bold;
 }
 
-.description {
-  color: #82765f;
-  margin: 12px 0 28px;
+.subtitle {
+  margin: 10px 0 25px;
+  color: #928064;
   font-size: 14px;
+  line-height: 1.9;
 }
+
+/* وصف النشاط */
+
+.store-type {
+  display: inline-block;
+  padding: 8px 20px;
+  margin-bottom: 25px;
+  border: 1px solid #e4d2a9;
+  border-radius: 30px;
+  background: #fffaf0;
+  color: #a77b27;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* أزرار التواصل */
 
 .social-link {
   width: 100%;
@@ -67,32 +111,49 @@ h1 {
   align-items: center;
   justify-content: center;
   gap: 13px;
-  text-decoration: none;
-  color: #76551d;
-  background: #fffaf0;
-  border: 1px solid #e8d5ad;
   padding: 16px;
-  border-radius: 14px;
-  margin-bottom: 13px;
+  margin-bottom: 14px;
+  text-decoration: none;
+  color: #85601d;
+  background: linear-gradient(135deg,#fff,#fffaf0);
+  border: 1px solid #e4d2a9;
+  border-radius: 15px;
   font-weight: bold;
   transition: .3s;
+  box-shadow: 0 4px 12px #a67e2a10;
 }
 
 .social-link:hover {
-  background: #f6ebd3;
+  background: #f7ecd4;
   transform: translateY(-3px);
+  box-shadow: 0 7px 18px #a67e2a25;
 }
 
 .social-link img {
-  width: 27px;
-  height: 27px;
-  object-fit: contain;
+  width: 25px;
+  height: 25px;
 }
 
 footer {
   margin-top: 25px;
-  font-size: 12px;
+  padding-top: 15px;
+  border-top: 1px solid #eee2c8;
   color: #a18b61;
+  font-size: 12px;
+}
+
+@media(max-width:480px) {
+  body {
+    padding: 18px 12px;
+  }
+
+  .container {
+    padding: 28px 18px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
 }
 </style>
 </head>
@@ -101,52 +162,130 @@ footer {
 
 <main class="container">
 
-  <img
-    <div class="profile">
-    <img src="IMG-20261224-WA0000.jpg" alt="أبو جاد ستور">
-</div>
+  <!-- شعار المكتبة والماركت -->
+
+  <div class="logo">
+
+    <svg viewBox="0 0 160 160"
+         xmlns="http://www.w3.org/2000/svg">
+
+      <defs>
+        <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#f9e5a8"/>
+          <stop offset="50%" stop-color="#c49a43"/>
+          <stop offset="100%" stop-color="#91651e"/>
+        </linearGradient>
+      </defs>
+
+      <!-- خلفية داخلية -->
+      <circle cx="80" cy="80" r="72"
+        fill="#fffaf0"/>
+
+      <!-- واجهة المحل -->
+      <path d="M28 65 L132 65 L125 53 L35 53 Z"
+        fill="url(#gold)" stroke="#98702c" stroke-width="2"/>
+
+      <path d="M35 65 L125 65 L125 119 L35 119 Z"
+        fill="#fff" stroke="#a77b27" stroke-width="3"/>
+
+      <!-- المظلة -->
+      <path d="M28 65 L132 65 L126 83
+        Q116 91 106 81
+        Q96 92 85 81
+        Q75 92 64 81
+        Q53 92 42 81
+        Q33 87 28 79 Z"
+        fill="url(#gold)" stroke="#98702c" stroke-width="2"/>
+
+      <!-- باب المحل -->
+      <rect x="66" y="87" width="28" height="32"
+        rx="3" fill="#f4e5c2"
+        stroke="#a77b27" stroke-width="2"/>
+
+      <circle cx="87" cy="103" r="2" fill="#a77b27"/>
+
+      <!-- كتاب على اليسار -->
+      <path d="M40 91 Q53 86 62 93 L62 111
+        Q51 105 40 111 Z"
+        fill="#d7aa4b" stroke="#91651e" stroke-width="2"/>
+
+      <path d="M62 93 Q73 86 82 91 L82 109
+        Q72 105 62 111 Z"
+        fill="#fff1cc" stroke="#91651e" stroke-width="2"/>
+
+      <path d="M46 97 L57 98 M46 102 L57 103"
+        stroke="#91651e" stroke-width="1.5"/>
+
+      <!-- عربة تسوق -->
+      <path d="M101 91 L113 91 L119 108 L106 108 Z"
+        fill="#d9b35d" stroke="#91651e" stroke-width="2"/>
+
+      <path d="M99 88 L103 88 L107 108"
+        stroke="#91651e" stroke-width="3"
+        fill="none" stroke-linecap="round"/>
+
+      <circle cx="108" cy="114" r="3" fill="#91651e"/>
+      <circle cx="119" cy="114" r="3" fill="#91651e"/>
+
+      <!-- نجمة ذهبية -->
+      <path d="M80 19 L84 29 L95 30 L87 37
+        L89 48 L80 42 L71 48 L73 37
+        L65 30 L76 29 Z"
+        fill="url(#gold)"/>
+
+      <!-- قاعدة الشعار -->
+      <path d="M37 127 Q80 137 123 127"
+        fill="none" stroke="#c49a43"
+        stroke-width="3" stroke-linecap="round"/>
+
+       </svg>
+
+  </div>
 
   <h1>أبو جاد ستور</h1>
 
-  <p class="description">
-    أهلاً وسهلاً بيكم في الصفحة الرسمية للمتجر
+  <p class="subtitle">
+    أهلاً وسهلاً بيكم في الصفحة الرسمية 
+    
   </p>
+
+ 
+  </div>
+
+ 
 
   <a class="social-link"
      href="https://www.facebook.com/share/1AHzXWcnTh/"
      target="_blank" rel="noopener noreferrer">
-
     <img src="https://cdn.simpleicons.org/facebook/1877F2"
          alt="Facebook">
-
     صفحتنا على فيسبوك
   </a>
 
   <a class="social-link"
      href="https://wa.me/201096363977"
      target="_blank" rel="noopener noreferrer">
-
     <img src="https://cdn.simpleicons.org/whatsapp/25D366"
          alt="WhatsApp">
-
     تواصل معنا واتساب
   </a>
 
   <a class="social-link"
      href="https://www.tiktok.com/@mohamedadel7990"
      target="_blank" rel="noopener noreferrer">
-
     <img src="https://cdn.simpleicons.org/tiktok/000000"
          alt="TikTok">
-
     تابعنا على تيك توك
   </a>
 
-  <footer>
-    جميع الحقوق محفوظة © أبو جاد ستور
-  </footer>
 
-</main>
-
+   
+  <footer> 
+      
+ جميع الحقوق محفوظة © أبو جاد ستور
+   <footer> 
+          
+          
+          </a> 
 </body>
-</html>
+   </html>
