@@ -6,13 +6,12 @@
     overflow: hidden;
     border: 5px solid #fff7e7;
     box-shadow: 0 5px 20px #b58a3640;
-    background: #fff;
 }
 
 .profile-circle img {
     width: 100%;
     height: 100%;
-    display: block;
     object-fit: cover;
-    object-position: center;
+    object-position: center center;
+    display: block;
 }
