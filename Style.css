@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: linear-gradient(135deg, #fffdf8, #f4ead5);
+  color: #29251d;
+  min-height: 100vh;
+  padding: 35px 15px;
+}
+
+.container {
+  width: 100%;
+  max-width: 450px;
+  margin: auto;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e5d2a7;
+  border-radius: 28px;
+  padding: 30px 22px;
+  box-shadow: 0 12px 40px rgba(140, 105, 35, 0.14);
+}
+
+/* صورة البروفايل */
+.profile-photo {
+  width: 155px;
+  height: 155px;
+  display: block;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  object-fit: contain;
+  object-position: center;
+  background: #ffffff;
+  border: 5px solid #d4ad55;
+  box-shadow: 0 5px 25px rgba(180, 140, 50, 0.3);
+}
+
+/* اسم المتجر */
+h1 {
+  color: #a77b27;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+/* الوصف */
+.description {
+  color: #82765f;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+/* أزرار التواصل */
+.social-link {
+  width: 100%;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  text-decoration: none;
+  color: #76551d;
+  background: linear-gradient(110deg, #fffaf0, #f6ebd3);
+  border: 1px solid #e8d5ad;
+  padding: 15px;
+  border-radius: 16px;
+  margin-bottom: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.social-link:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 7px 18px rgba(180, 140, 50, 0.2);
+  background: #f5e8c9;
+}
+
+.social-link img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+/* صندوق QR */
+.qr-box {
+  margin-top: 30px;
+  padding: 22px 12px;
+  border: 1px solid #e8d5ad;
+  background: #fffdf8;
+  border-radius: 20px;
+}
+
+.qr-box h2 {
+  color: #a77b27;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.qr-box p {
+  color: #82765f;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+/* رمز QR */
+#qrcode {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 190px;
+}
+
+#qrcode img,
+#qrcode canvas {
+  display: block;
+  margin: auto;
+  max-width: 100%;
+  height: auto;
+}
+
+#qr-error {
+  color: #b33;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+/* أسفل الموقع */
+footer {
+  margin-top: 28px;
+  color: #a18b61;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* الموبايل */
+@media (max-width: 480px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .container {
+    padding: 25px 17px;
+  }
+
+  .profile-photo {
+    width: 140px;
+    height: 140px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  .social-link {
+    font-size: 15px;
+  }
+}
