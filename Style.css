@@ -160,3 +160,13 @@ footer {
         padding: 15px;
     }
 }
+.container {
+    opacity: 0;
+    transform: translateY(15px);
+    transition: opacity .7s ease, transform .7s ease;
+}
+
+.container.loaded {
+    opacity: 1;
+    transform: translateY(0);
+}
