@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>أبو جاد ستور | الصفحة الرسمية</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: #faf8f2;
+  color: #29251d;
+  min-height: 100vh;
+  padding: 30px 15px;
+}
+
+.container {
+  width: 100%;
+  max-width: 430px;
+  margin: auto;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e5d2a7;
+  border-radius: 25px;
+  padding: 30px 22px;
+  box-shadow: 0 10px 35px rgba(140, 105, 35, .12);
+}
+
+.logo {
+  width: 115px;
+  height: 115px;
+  margin: auto;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #f8e8bf, #b58a36);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 42px;
+  font-weight: bold;
+  color: white;
+  border: 5px solid #fff7e7;
+  box-shadow: 0 5px 20px #b58a3640;
+}
+
+h1 {
+  color: #a77b27;
+  margin-top: 18px;
+  font-size: 29px;
+}
+
+.description {
+  color: #82765f;
+  margin: 12px 0 28px;
+  font-size: 14px;
+}
+
+.social-link {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  text-decoration: none;
+  color: #76551d;
+  background: #fffaf0;
+  border: 1px solid #e8d5ad;
+  padding: 16px;
+  border-radius: 14px;
+  margin-bottom: 13px;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.social-link:hover {
+  background: #f6ebd3;
+  transform: translateY(-3px);
+}
+
+.social-link img {
+  width: 27px;
+  height: 27px;
+  object-fit: contain;
+}
+
+.qr-box {
+  margin-top: 28px;
+  padding: 20px 10px;
+  border: 1px solid #e8d5ad;
+  background: #fffdf8;
+  border-radius: 17px;
+}
+
+.qr-box h2 {
+  color: #a77b27;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.qr-box p {
+  color: #82765f;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+#qrcode {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 180px;
+}
+
+#qrcode img,
+#qrcode canvas {
+  display: block;
+  margin: auto;
+  max-width: 100%;
+}
+
+#qr-error {
+  color: #b33;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+footer {
+  margin-top: 25px;
+  font-size: 12px;
+  color: #a18b61;
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+  <div class="logo">أ ج</div>
+
+  <h1>أبو جاد ستور</h1>
+
+  <p class="description">
+    أهلاً وسهلاً بيكم في الصفحة الرسمية للمتجر
+  </p>
+
+  <a class="social-link"
+     href="https://www.facebook.com/share/1AHzXWcnTh/"
+     target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.simpleicons.org/facebook/1877F2"
+         alt="Facebook">
+    صفحتنا على فيسبوك
+  </a>
+
+  <a class="social-link"
+     href="https://wa.me/201096363977"
+     target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.simpleicons.org/whatsapp/25D366"
+         alt="WhatsApp">
+    تواصل معنا واتساب
+  </a>
+
+  <a class="social-link"
+     href="https://www.tiktok.com/@mohamedadel7990"
+     target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.simpleicons.org/tiktok/000000"
+         alt="TikTok">
+    تابعنا على تيك توك
+  </a>
+
+  <section class="qr-box">
+    <h2>رمز QR الخاص بالمتجر</h2>
+    <p>امسح الرمز لفتح صفحة أبو جاد ستور</p>
+
+    <div id="qrcode"></div>
+    <p id="qr-error"></p>
+  </section>
+
+  <footer>
+    جميع الحقوق محفوظة © أبو جاد ستور
+  </footer>
+
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+<script>
+window.addEventListener("load", function () {
+
+  var qrContainer = document.getElementById("qrcode");
+  var errorMessage = document.getElementById("qr-error");
+
+  if (typeof QRCode === "undefined") {
+    errorMessage.textContent = "تعذر تحميل رمز QR. تحقق من اتصال الإنترنت.";
+    return;
+  }
+
+  var pageAddress = window.location.href;
+
+  new QRCode(qrContainer, {
+    text: pageAddress,
+    width: 180,
+    height: 180,
+    colorDark: "#9b7026",
+    colorLight: "#ffffff",
+    correctLevel: QRCode.CorrectLevel.H
+  });
+
+});
+</script>
+
+</body>
+</html>
